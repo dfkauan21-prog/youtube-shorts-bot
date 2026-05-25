@@ -46,8 +46,15 @@ pip install -r requirements.txt
 ## Configuração do .env
 
 Copie o arquivo de exemplo:
+
+**Linux/Mac:**
 ```bash
 cp .env.example .env
+```
+
+**Windows:**
+```powershell
+copy .env.example .env
 ```
 
 Edite o `.env` com suas chaves:
